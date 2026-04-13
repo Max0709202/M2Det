@@ -1,7 +1,7 @@
 # M2Det
 Codebase for AAAI2019 "M2Det: A Single-Shot Object Detector based on Multi-Level Feature Pyramid Network" [[Paper link]](https://qijiezhao.github.io/imgs/m2det.pdf)
 
-Author: Qijie Zhao. Date: 19/01/2019
+Author: Noriaki Nishida. Date: 19/01/2019
 
 # Contents
 
@@ -182,11 +182,4 @@ Please cite the following paper if you feel M2Det useful to your research
   booktitle   = {The Thirty-Third AAAI Conference on Artificial Intelligence,AAAI},
   year      = {2019},
 }
-```
-
-
-## Contact
-For any question, please file an issue or contact
-```
-Qijie Zhao: zhaoqijie@pku.edu.cn
 ```
